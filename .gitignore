@@ -1,0 +1,18 @@
+# Dados grandes não versionados
+data/raw/*.csv
+data/raw/*.zip
+data/processed/*.csv
+data/processed/*.parquet
+
+# Saídas geradas localmente
+outputs/figures/*.png
+outputs/figures/*.html
+outputs/tables/*.csv
+
+# Python e Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
