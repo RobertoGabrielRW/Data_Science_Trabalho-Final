@@ -1,0 +1,27 @@
+Projeto: Análise Exploratória de Queimadas no Pará e no Brasil (1998–2026) — BDQueimadas / INPE
+Instituição: Universidade Federal do Sul e Sudeste do Pará (UNIFESSPA) — IGE / FSI
+Disciplina: Inteligência Artificial (Turma SI-2024) — Professor: Adam D. F. dos Santos
+Integrantes: [Preencher Nome 1], [Preencher Nome 2], [Preencher Nome 3], [Preencher Nome 4]
+
+Observação conforme página 1 do edital:
+Como o conjunto completo de CSVs brutos e tratados ultrapassa 5,7 GB (acima do limite do SIGAA),
+fornecemos abaixo os links oficiais e reproduzíveis para download integral das bases utilizadas:
+
+1. Portal BDQueimadas / TerraBrasilis (INPE):
+   https://terrabrasilis.dpi.inpe.br/queimadas/bdqueimadas/
+
+2. Servidor de Dados Abertos do INPE (Dataserver COIDS):
+   - Série anual Brasil — Todos os Satélites (1998–2025):
+     https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/anual/Brasil_todos_sats/
+   - Série anual Brasil — Satélite de Referência AQUA_M-T (2003–2025):
+     https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/anual/Brasil_sat_ref/
+   - Série anual América do Sul — Satélite de Referência AQUA_M-T (2003–2025):
+     https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/anual/AMS_sat_ref/
+   - Série mensal 2026 (Brasil e América do Sul):
+     https://dataserver-coids.inpe.br/queimadas/queimadas/focos/csv/mensal/
+
+3. Benchmark Externo de Área Queimada (Tabela 13, 1985–2025):
+   - MapBiomas Fogo: https://brasil.mapbiomas.org/colecoes-mapbiomas/
+
+4. Repositório GitHub do Projeto (códigos, notebooks e documentação):
+   https://github.com/RobertoGabrielRW/Data_Science_Trabalho-Final
