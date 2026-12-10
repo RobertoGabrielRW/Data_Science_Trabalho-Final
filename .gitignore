@@ -1,6 +1,8 @@
 # Dados grandes não versionados
 data/raw/*.csv
 data/raw/*.zip
+data/raw/**/*.csv
+data/raw/**/*.zip
 data/processed/*.csv
 data/processed/*.parquet
 
